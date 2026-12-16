@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Адмінка — Правовий Щит</title><link rel="icon" href="favicon.ico"><link rel="stylesheet" href="css/normalize.css"><link rel="stylesheet" href="css/style.css"></head><body class="light">
+<main class="wrap sec" style="padding-top:32px">
+<h1 class="mb" style="font-size:32px">Адмінка: записи, клієнти, адвокати</h1>
+<form id="login" class="row" style="align-items:flex-end"><label style="margin:0;flex:1;min-width:240px">Токен доступу (ADMIN_TOKEN)<input id="token" type="password" autocomplete="off"></label><button class="btn" type="submit">Увійти</button></form>
+<p id="msg" role="status" class="ok bad"></p>
+<div id="app" hidden>
+<div class="chips"><button class="chip" type="button" data-tab="appts" aria-pressed="true">Записи</button><button class="chip" type="button" data-tab="clients" aria-pressed="false">Клієнти</button><button class="chip" type="button" data-tab="lawyers" aria-pressed="false">Адвокати</button><button class="chip" type="button" id="out" aria-pressed="false">Вийти</button></div>
+<section id="appts" style="overflow-x:auto"></section><section id="clients" hidden style="overflow-x:auto"></section>
+<section id="lawyers" hidden><div id="llist" style="overflow-x:auto"></div>
+<form id="lform" class="card mt" style="max-width:640px"><h3>Додати адвоката</h3><label>П.І.Б.<input name="fullName" required></label><label>Спеціалізація<input name="specialization" required></label><label>Стаж, років<input name="experienceYears" type="number" min="0"></label><label>№ свідоцтва<input name="licenseNumber"></label><label>Посилання на ЄРАУ (https://…)<input name="eraUrl"></label><p class="mt"><button class="btn" type="submit">Додати</button></p></form></section>
+</div></main><script src="js/admin.js" defer></script></body></html>
